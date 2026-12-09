@@ -35,7 +35,7 @@
       "name": "英業達",
       "cost": 66.3,
       "lots": 6,
-      "current": 39.45,
+      "current": 41.1,
       "entangle": 20,
       "vol": "0.26x",
       "bias": "-4.3%",
@@ -50,7 +50,7 @@
       "name": "台積電",
       "cost": null,
       "lots": 0,
-      "current": 2140.0,
+      "current": 2130.0,
       "entangle": 7,
       "vol": "0.56x",
       "bias": "1.4%",
@@ -65,7 +65,7 @@
       "name": "台泥",
       "cost": 23.9,
       "lots": 6,
-      "current": 24.35,
+      "current": 24.4,
       "entangle": 5,
       "vol": "0.89x",
       "bias": "0.6%",
@@ -80,7 +80,7 @@
       "name": "長榮",
       "cost": null,
       "lots": 0,
-      "current": 260.0,
+      "current": 259.5,
       "entangle": 41,
       "vol": "0.44x",
       "bias": "2.9%",
@@ -93,5 +93,5 @@
       "notes": "後端官方 242.5->243.0"
     }
   ],
-  "updated": "2026-12-08 18:51 backend auto 1101=24.35"
+  "updated": "2026-12-09 21:26 backend auto 1101=24.40"
 }
