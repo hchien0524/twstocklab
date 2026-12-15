@@ -35,7 +35,7 @@
       "name": "英業達",
       "cost": 66.3,
       "lots": 6,
-      "current": 39.95,
+      "current": 39.45,
       "entangle": 20,
       "vol": "0.26x",
       "bias": "-4.3%",
@@ -50,7 +50,7 @@
       "name": "台積電",
       "cost": null,
       "lots": 0,
-      "current": 2010.0,
+      "current": 2050.0,
       "entangle": 7,
       "vol": "0.56x",
       "bias": "1.4%",
@@ -93,5 +93,5 @@
       "notes": "後端官方 242.5->243.0"
     }
   ],
-  "updated": "2026-12-11 23:46 backend auto 1101=23.50"
+  "updated": "2026-12-15 02:19 backend auto 1101=23.50"
 }
